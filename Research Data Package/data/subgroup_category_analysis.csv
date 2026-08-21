@@ -1,0 +1,64 @@
+﻿group_type,group_value,participant_count,total_coded_units,category,coded_units,category_share_percent
+professional_role,Cybersecurity specialist,6,123,Key management,9,7.32
+professional_role,Cybersecurity specialist,6,123,Management and governance,62,50.41
+professional_role,Cybersecurity specialist,6,123,Security infrastructure,24,19.51
+professional_role,Cybersecurity specialist,6,123,Redundancy and availability,9,7.32
+professional_role,Cybersecurity specialist,6,123,Monitoring and observability,6,4.88
+professional_role,Cybersecurity specialist,6,123,Standards and interoperability,2,1.63
+professional_role,Cybersecurity specialist,6,123,Channel security,3,2.44
+professional_role,Cybersecurity specialist,6,123,unmapped,0,0.00
+professional_role,Cybersecurity specialist,6,123,Performance and latency,8,6.50
+professional_role,Network engineer,8,243,Key management,12,4.94
+professional_role,Network engineer,8,243,Management and governance,114,46.91
+professional_role,Network engineer,8,243,Security infrastructure,36,14.81
+professional_role,Network engineer,8,243,Redundancy and availability,25,10.29
+professional_role,Network engineer,8,243,Monitoring and observability,11,4.53
+professional_role,Network engineer,8,243,Standards and interoperability,11,4.53
+professional_role,Network engineer,8,243,Channel security,11,4.53
+professional_role,Network engineer,8,243,unmapped,11,4.53
+professional_role,Network engineer,8,243,Performance and latency,12,4.94
+professional_role,Quantum communications researcher,4,63,Key management,4,6.35
+professional_role,Quantum communications researcher,4,63,Management and governance,28,44.44
+professional_role,Quantum communications researcher,4,63,Security infrastructure,12,19.05
+professional_role,Quantum communications researcher,4,63,Redundancy and availability,7,11.11
+professional_role,Quantum communications researcher,4,63,Monitoring and observability,2,3.17
+professional_role,Quantum communications researcher,4,63,Standards and interoperability,2,3.17
+professional_role,Quantum communications researcher,4,63,Channel security,0,0.00
+professional_role,Quantum communications researcher,4,63,unmapped,0,0.00
+professional_role,Quantum communications researcher,4,63,Performance and latency,8,12.70
+professional_role,Systems administrator,2,32,Key management,2,6.25
+professional_role,Systems administrator,2,32,Management and governance,15,46.88
+professional_role,Systems administrator,2,32,Security infrastructure,6,18.75
+professional_role,Systems administrator,2,32,Redundancy and availability,5,15.62
+professional_role,Systems administrator,2,32,Monitoring and observability,1,3.12
+professional_role,Systems administrator,2,32,Standards and interoperability,1,3.12
+professional_role,Systems administrator,2,32,Channel security,0,0.00
+professional_role,Systems administrator,2,32,unmapped,0,0.00
+professional_role,Systems administrator,2,32,Performance and latency,2,6.25
+sector,Defence-related organisation,14,355,Key management,19,5.35
+sector,Defence-related organisation,14,355,Management and governance,162,45.63
+sector,Defence-related organisation,14,355,Security infrastructure,57,16.06
+sector,Defence-related organisation,14,355,Redundancy and availability,37,10.42
+sector,Defence-related organisation,14,355,Monitoring and observability,16,4.51
+sector,Defence-related organisation,14,355,Standards and interoperability,15,4.23
+sector,Defence-related organisation,14,355,Channel security,12,3.38
+sector,Defence-related organisation,14,355,unmapped,11,3.10
+sector,Defence-related organisation,14,355,Performance and latency,26,7.32
+sector,Private financial technology enterprise,3,52,Key management,5,9.62
+sector,Private financial technology enterprise,3,52,Management and governance,29,55.77
+sector,Private financial technology enterprise,3,52,Security infrastructure,10,19.23
+sector,Private financial technology enterprise,3,52,Redundancy and availability,3,5.77
+sector,Private financial technology enterprise,3,52,Monitoring and observability,1,1.92
+sector,Private financial technology enterprise,3,52,Standards and interoperability,0,0.00
+sector,Private financial technology enterprise,3,52,Channel security,2,3.85
+sector,Private financial technology enterprise,3,52,unmapped,0,0.00
+sector,Private financial technology enterprise,3,52,Performance and latency,2,3.85
+sector,Private telecommunications enterprise,3,54,Key management,3,5.56
+sector,Private telecommunications enterprise,3,54,Management and governance,28,51.85
+sector,Private telecommunications enterprise,3,54,Security infrastructure,11,20.37
+sector,Private telecommunications enterprise,3,54,Redundancy and availability,6,11.11
+sector,Private telecommunications enterprise,3,54,Monitoring and observability,3,5.56
+sector,Private telecommunications enterprise,3,54,Standards and interoperability,1,1.85
+sector,Private telecommunications enterprise,3,54,Channel security,0,0.00
+sector,Private telecommunications enterprise,3,54,unmapped,0,0.00
+sector,Private telecommunications enterprise,3,54,Performance and latency,2,3.70

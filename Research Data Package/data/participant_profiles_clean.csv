@@ -1,0 +1,21 @@
+﻿participant_id,professional_role,specialism,sector,experience_years,macsec_familiarity,qkd_familiarity,critical_infrastructure_familiarity
+P01,Network engineer,Defence backbone architecture,Defence related,18,High,Moderate,High
+P02,Network engineer,Optical transport integration,Defence related,14,High,Moderate to high,High
+P03,Network engineer,Secure data centre interconnection,Defence related,21,Very high,Moderate,High
+P04,Network engineer,Carrier metro and core networks,Telecommunications,12,High,Moderate,High
+P05,Network engineer,Software defined network automation,Defence related,10,Moderate to high,Moderate,High
+P06,Network engineer,Resilient field communications,Defence related,17,Moderate to high,Low to moderate,Very high
+P07,Network engineer,Financial data centre networking,Financial technology,15,Very high,Low to moderate,High
+P08,Network engineer,Secure optical network design,Defence related,13,High,High,High
+P09,Cybersecurity specialist,Defence security architecture,Defence related,19,High,High,Very high
+P10,Cybersecurity specialist,Security operations and monitoring,Defence related,16,Moderate,Moderate,Very high
+P11,Cybersecurity specialist,"Risk, compliance, and assurance",Defence related,20,Moderate,Low to moderate,High
+P12,Cybersecurity specialist,Financial security engineering,Financial technology,11,High,Moderate,High
+P13,Cybersecurity specialist,Cryptographic key management,Defence related,23,Very high,High,Very high
+P14,Cybersecurity specialist,Cloud and zero trust architecture,Telecommunications,9,Moderate,Moderate,High
+P15,Quantum communications researcher,QKD security and implementation physics,Defence related,18,Moderate,Very high,High
+P16,Quantum communications researcher,Quantum network engineering,Defence related,12,Low to moderate,Very high,High
+P17,Quantum communications researcher,Telecommunications QKD research and development,Telecommunications,14,Moderate,Very high,High
+P18,Quantum communications researcher,Long distance and satellite QKD,Defence related,9,Low to moderate,High,High
+P19,Systems administrator,Secure infrastructure operations,Defence related,17,Moderate,Low to moderate,Very high
+P20,Systems administrator,Financial platform and cloud operations,Financial technology,8,Moderate,Low,High

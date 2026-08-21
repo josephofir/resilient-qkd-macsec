@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research data package, please cite the associated manuscript."
+title: "Research data for Resilient QKD Integration with MACsec in Critical Telecommunications Infrastructure"
+type: dataset
+authors:
+  - family-names: Joseph
+    given-names: Ofir
+  - family-names: Aviv
+    given-names: Itzhak
+  - family-names: Dahan
+    given-names: Eran
+  - family-names: Hadar
+    given-names: Irit
+version: "2026-08-09"
+date-released: 2026-08-09
+repository-code: "https://github.com/josephofir/resilient-qkd-macsec/"

@@ -1,0 +1,21 @@
+﻿participant_id,interview_number,transcript_file,professional_role,specialism,sector,experience_years,analyzable_response_count,retained_coding_unit_count,excluded_scaffolding_count,coding_validation_status
+P01,1,Transcripts.docx,Network engineer,Defence backbone architecture,Defence related,18,12,48,18,Reviewed and approved
+P02,2,Transcripts.docx,Network engineer,Optical transport integration,Defence related,14,12,45,3,Reviewed and approved
+P03,3,Transcripts.docx,Network engineer,Secure data centre interconnection,Defence related,21,9,34,3,Reviewed and approved
+P04,4,Transcripts.docx,Network engineer,Carrier metro and core networks,Telecommunications,12,8,24,1,Reviewed and approved
+P05,5,Transcripts.docx,Network engineer,Software defined network automation,Defence related,10,9,30,4,Reviewed and approved
+P06,6,Transcripts.docx,Network engineer,Resilient field communications,Defence related,17,9,30,6,Reviewed and approved
+P07,7,Transcripts.docx,Network engineer,Financial data centre networking,Financial technology,15,7,16,0,Reviewed and approved
+P08,8,Transcripts.docx,Network engineer,Secure optical network design,Defence related,13,8,16,1,Reviewed and approved
+P09,9,Transcripts.docx,Cybersecurity specialist,Defence security architecture,Defence related,19,9,26,2,Reviewed and approved
+P10,10,Transcripts.docx,Cybersecurity specialist,Security operations and monitoring,Defence related,16,7,19,3,Reviewed and approved
+P11,11,Transcripts.docx,Cybersecurity specialist,"Risk, compliance, and assurance",Defence related,20,9,19,1,Reviewed and approved
+P12,12,Transcripts.docx,Cybersecurity specialist,Financial security engineering,Financial technology,11,7,19,5,Reviewed and approved
+P13,13,Transcripts.docx,Cybersecurity specialist,Cryptographic key management,Defence related,23,9,27,3,Reviewed and approved
+P14,14,Transcripts.docx,Cybersecurity specialist,Cloud and zero trust architecture,Telecommunications,9,7,13,1,Reviewed and approved
+P15,15,Transcripts.docx,Quantum communications researcher,QKD security and implementation physics,Defence related,18,8,19,4,Reviewed and approved
+P16,16,Transcripts.docx,Quantum communications researcher,Quantum network engineering,Defence related,12,7,14,3,Reviewed and approved
+P17,17,Transcripts.docx,Quantum communications researcher,Telecommunications QKD research and development,Telecommunications,14,8,17,1,Reviewed and approved
+P18,18,Transcripts.docx,Quantum communications researcher,Long distance and satellite QKD,Defence related,9,6,13,1,Reviewed and approved
+P19,19,Transcripts.docx,Systems administrator,Secure infrastructure operations,Defence related,17,7,15,1,Reviewed and approved
+P20,20,Transcripts.docx,Systems administrator,Financial platform and cloud operations,Financial technology,8,8,17,1,Reviewed and approved

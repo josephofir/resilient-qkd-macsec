@@ -1,0 +1,16 @@
+﻿metric,value
+participants,20
+analyzable_response_records,166
+canonical_topics_represented,15
+retained_substantive_meaning_units,461
+excluded_conversational_or_logistical_units,62
+additional_final_semantic_exclusions,42
+open_code_vocabulary_entries,71
+total_codebook_reference_rows,149
+instantiated_open_codes,36
+focused_code_vocabulary_entries,65
+instantiated_focused_codes,35
+principal_requirement_categories,8
+retained_unmapped_units,11
+selected_in_vivo_phrases,35
+coding_validation_rows_reviewed_and_approved,461
